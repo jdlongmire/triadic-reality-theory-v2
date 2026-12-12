@@ -1,0 +1,24 @@
+# WP-TRT2-PAR: Primitive Action refinement and joint necessity
+
+Status: proposed foundational amendment and authorized initiation package, JD Longmire, TRT discussion, 2026-12-12 ("Proceed"). No axiom amendment, theorem promotion or canonical repository promotion is effected by this package.
+
+## Execution contract
+Origin: TRT project discussion, 2026-12-12. Baseline v2 main 19d60622756f2fa929bb07e0e222aeaecadb0931; EBCC-001 v1.0 retrieved from ai-bridge main (9188f59fcc64385cc86c2e4888ab5bb523e58c77). Muse executes; thinx-003 advises and independently verifies under ratified ConOps v0.5, with independent session/engine or uninvolved peer where required. thinx-gpt is auxiliary author of initiation; named reviewer from distinct V&V role required. JD retains authority over axioms, ontological commitments and canonical promotion. Coordinate with existing WP-TRT2-001/002/003 and QCC; avoid duplicate work. No direct-to-main research edits.
+
+## Proposed refinement
+L3: ontological logical constraint (retain identity, non-contradiction, excluded middle and typed scope). I-infinity: unbounded informational representability (retain distinction between representable, coherent, actualizable and actual). A0: primitive actualizing efficacy, not exhausted by a transition between prior states. Actuality/Obtains is a realized condition distinct from the proposed efficacy. T:s_i -> s_j is a derivative state-transition representation where applicable, not a necessary temporal or ontic antecedent to A0. Retain compact identity chi ≡ A0(I-infinity | L3); preserve additional physical admissibility constraints and do not assume every coherent specification is actualizable. Do not assume an independently instantiated domain of nonactual possibilities. Treat the refinement as proposed, not already canonical.
+
+## Research tasks and acceptance criteria
+1. Preserve adversarial record (companion note); attach complete transcript if available and authorized; identify provenance and any omissions. Pass: faithful traceable record with explicit limits.
+2. Draft foundational amendment and independently characterize A0, L3 and I-infinity, with typed domains and semantics. Distinguish efficacy from Obtains without circularity or presupposed actuality. Pass: definitions and explicit axioms audited, including non-temporal interpretation and no covert prior-state requirement.
+3. Reconstruct static actualist structuralism as a model with differentiated constrained structure and primitive Obtains, no transition and no A0. Test both brute actualist and necessitarian variants. Pass: model or precise inconsistency proof, with assumptions recorded; failure to explain is not automatically inconsistency.
+4. Develop joint necessity and pairwise insufficiency theorem targets. Use independently interpreted predicates L,I,A,Obtains and explicit bridge principles; do not define Obtains as the conjunction or assume the theorem in the proof. Test deletion of each primitive and conservative definitional reductions. Pass: conditional proofs, independence models or clearly unresolved obligations, with premise ledger. No universal impossibility claim absent proof.
+5. Reconcile foundations/canonical-synthesis-v1.0-candidate.md, ontology/types, axioms, formalization/sequential-actualization.md, TRT-M0, TO-1/4/6 and relevant TO-2/3/QCC dependencies, claim registry and countermodel suite. Preserve R/D/X typing and separate physical constraints. Pass: path-level reconciliation matrix and proof dependency audit (axioms, sorry/admit, semantic match, reproducibility).
+6. Reconcile predecessor v1 hard core and v0.10 manuscript through proposed revision and traceability, not silent historical rewrite; document NAAN implications and source audit for named competitors. Pass: source-commit provenance and revision proposal; no promotion without JD approval.
+7. Update stale v2 role assignments consistently with ConOps v0.5, after governance review. Pass: explicit accountability and independent verification record.
+8. Independent top-tier Advisor review (Astra or Opus 5.5 per ConOps) with findings returned to originating TRT discussion; preserve dissent and escalate major commitments to JD. Pass: evidence-linked dispositions and named independent reviewer.
+
+## Definition of done
+Initiation: WP and adversarial record reviewed and merged; source branch cleanup verified. Research: all tasks dispositioned, including negative results and unresolved proof obligations, with named independent review and JD approval for foundational changes. Delivery: reviewed PR merged, destination content verified, source branch deleted and verified, carrying bridge handoff closed with evidence. Formal proof completion may be a separate milestone; no false closure. No promotion of v2 without G1-G5 and JD decision. Report each task disposition to origin.
+
+Human-Curated, AI-Enabled (HCAE)
