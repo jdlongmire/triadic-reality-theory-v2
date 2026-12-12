@@ -43,6 +43,9 @@ Recorded from the independent Advisor disposition on this initiation package (th
 11. No registered theorem obligation (TO-1, TO-2, TO-3, TO-6) states this research question. Consider registering a new obligation, or a conjecture entry, so research completion has a registry target and a promotion rule like the existing obligations.
 12. Checkpoints and cleanup: partial results are reported to JD at each task disposition, not only at final delivery, so execution does not run open-ended. This initiation PR's own cleanup (branch deletion verified after merge) is owed at its merge, not only at final delivery.
 
+## Task dispositions
+- Task 1 (R1 formalization): dispositioned in work-packages/WP-TRT2-QCC-task1-r1-formalization.md; premise ledger records P1 to P4 as independent premises, the cross-context step identified and not taken, and the two assumptions of Cabello 1406.5656 named from the full text. Pending independent verification (thinx-003).
+
 ## Definition of done
 Research completion requires all tasks dispositioned with evidence (including negative results), reproducible checks, explicit premise provenance and independent review. Delivery completion requires reviewed PR merged, destination verified at commit, source branch deletion verified, and carrying handoff closed with evidence. Initiation PR only establishes the package; it does not complete research. Escalate new axioms, material scope changes, and unresolved governance gates to JD.
 
