@@ -33,4 +33,7 @@ Internal IDs; reconcile TO registry through governance, no claim promotion. Each
 | QE-09 | Reconstruction premise audit |
 Priority: reproduce existing results, QE-00/09 then QE-01–08; parallel graph/continuum/field work where independent. Stop at actual governance decisions; negative results complete bounded investigations. Publication candidates: TEDH framework; relational co-admissibility; quantum conservation; high-curvature BH physics.
 
+
+EG-01–05 are subtask IDs under TEDH-04/05/06d/07/10, defined in entanglement-geometry-bridge.md. Conditional standard-QM benchmarks, independent reproduction pending; no registry promotion. QE-00/09 remain critical path.
+
 Human-Curated, AI-Enabled (HCAE)
