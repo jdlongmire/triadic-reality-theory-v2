@@ -35,3 +35,6 @@ Recorded from the independent Advisor disposition on this initiation package (th
 Initiation: WP and adversarial record reviewed and merged; source branch cleanup verified. Research: all tasks dispositioned, including negative results and unresolved proof obligations, with named independent review and JD approval for foundational changes. Delivery: reviewed PR merged, destination content verified, source branch deleted and verified, carrying bridge handoff closed with evidence. Formal proof completion may be a separate milestone; no false closure. No promotion of v2 without G1-G5 and JD decision. Report each task disposition to origin.
 
 Human-Curated, AI-Enabled (HCAE)
+
+## Task dispositions
+- Task 2 (partial), 2026-12-12: candidate definition of A0 registered as the working candidate with JD approval; BR-A0 pre-registered in the premise ledger; adoption deferred to the post-Task 3 decision point. See work-packages/WP-TRT2-PAR-task2-candidate-definition.md.
