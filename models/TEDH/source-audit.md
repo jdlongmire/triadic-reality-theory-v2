@@ -8,4 +8,7 @@ Primary-source candidates from conversation; no full-text verification performed
 - Existing v1 GRAV/BORN/QSA/ACT and v2 PAR/QCC/TO artifacts: pin revisions and audit exact relation; no wholesale migration.
 Earlier Information Cycle Hypothesis and manuscript section 6 reference unverified; locate historical artifacts with provenance before citing.
 
+
+2026-12-12 extension: see quantum-gravity-literature-matrix.md for primary passage/abstract access and remaining audit; cox-interview-research-crosswalk.md for contextual interview.
+
 Human-Curated, AI-Enabled (HCAE)
