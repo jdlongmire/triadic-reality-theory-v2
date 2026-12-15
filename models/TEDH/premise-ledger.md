@@ -19,5 +19,11 @@ Internal research statuses only; no registry changes.
 | Persistence of noninstantiated information (IASP/QIASP) | Conjectures |
 | Expansion actualization, BH return, entropy cycle | Conjectures; no energy/entropy balance or empirical prediction |
 | Operational novelty | Open; distinguish mathematical equivalence from ontology |
+| Fixed tensor factorisation of subsystem Hilbert spaces | Imported benchmark assumption (PR #12); EG benchmarks |
+| Cao et al. decreasing-length ansatz | Imported ansatz, labelled as such in the bridge file (PR #12) |
+| I0 bound with regularisation or quotient of zero-length edges | Assumed (PR #12); EG benchmarks |
+| Independently specified U(1) connection | Assumed structure (PR #12); EG benchmarks |
+| Local-minimisation candidate derivative law | Candidate law, not derived; TEDH-05 |
+| Proposed D_BH return map | Conjecture; no mechanism established |
 
 Human-Curated, AI-Enabled (HCAE)
