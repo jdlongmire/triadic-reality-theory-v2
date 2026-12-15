@@ -1,0 +1,5 @@
+# Candidate geometric phase transition
+TEDH-04/05: conjectural Landau potential F(q,C)=(alpha C-mu)q^2/2+lambda q^4/4, q in [0,1], alpha,mu,lambda>0. Minimum q*=min(1,sqrt((mu-alpha C)/lambda)) when C<mu/alpha; zero otherwise. Ccrit=mu/alpha. Derived conditionally from auxiliary potential; not derived from L3,I,A. C1 and C2 can differ for coupled configurations, but must calibrate units/parameters independently. No physical dynamics follows from a static minimizer. q=0 does not itself prove geometry absent outside stipulated semantics.
+TEDH-07/09: Schwarzschild K=48 G^2 M^2/(c^4 r^6); rs=2GM/c^2, K(rs)=3c^8/(4G^4 M^4). Universal Kc conjecture gives rc=(48 G^2 M^2/(c^4 Kc))^(1/6), rc proportional M^(1/3), rc/rs proportional M^(-2/3). Classical extrapolation only, not validated near quantum regime; horizon is not universal curvature trigger. Need gauge-invariant continuum limit, dimensions, mesh scaling, relation to curvature (holonomy alone insufficient), Lorentzian causal dynamics and backreaction. No numerical physical threshold derived.
+
+Human-Curated, AI-Enabled (HCAE)
