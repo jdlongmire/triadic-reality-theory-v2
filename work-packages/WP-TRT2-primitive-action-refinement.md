@@ -38,3 +38,4 @@ Human-Curated, AI-Enabled (HCAE)
 
 ## Task dispositions
 - Task 2 (partial), 2026-12-12: candidate definition of A0 registered as the working candidate with JD approval; BR-A0 pre-registered in the premise ledger; adoption deferred to the post-Task 3 decision point. See work-packages/WP-TRT2-PAR-task2-candidate-definition.md.
+- Task 2 clarification, 2026-12-16: BR-A0 clarified per JD ruling on verification findings 1, 7, 8 (codomain re-typed on the Obtains-independent sort Det; variable ranges over Det; strength necessary across admissible interpretations); stage step declared (inputs actualizable; the admissible-to-actualizable step named as the admissibility assessment) and clause 5 iteration glossed as order of application. Task 3 is unblocked against the clarified wording. See work-packages/WP-TRT2-PAR-task2-candidate-definition.md.
