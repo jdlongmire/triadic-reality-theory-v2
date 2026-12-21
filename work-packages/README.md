@@ -10,3 +10,4 @@ Human-Curated, AI-Enabled (HCAE)
 
 - [WP-TRT2-LOA-001](WP-TRT2-LOA-001.md) — Law of Actualization research plan and obligation register.
 - [WP-TRT2-LOA-002](WP-TRT2-LOA-002.md) — Finite realization cases, premise removal and CM-5.
+- [WP-TRT2-LOA-004](WP-TRT2-LOA-004.md) — Delayed capacitor readout and calibrated failure conditions.
