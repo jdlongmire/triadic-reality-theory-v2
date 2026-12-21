@@ -24,4 +24,17 @@ LoA-1 identity criteria beyond reflexivity; 2 same-respect noncontradiction; 3 d
 
 Adversarial register: CM-1 unstable identity; 2 contradictory inscriptions versus contradictory fact; 3 intuitionistic realization; 4 paraconsistency; 5 nondistributive outcomes; 6 specification-determined realization; 7 transient realization; 8 incompatible contexts. Preserve successful countermodels and narrow conclusions. Cross-reference the [quantum package](WP-TRT2-quantum-correlation-constraints.md) when deriving consequences across contexts.
 
+### LoA-7 through LoA-9 — Two-event joint-admissibility control
+
+**Independent verdict: PASS for this finite control, with a bounded negative result.** Fix distinct event IDs u and v in one context and respect. Begin with empty history and q everywhere unspecified. For bits a and b, the valuation V_ab assigns a at u, b at v, and 0 elsewhere. It marks exactly the assigned bit true at each ID. In the TO-1 seed this same valuation witnesses admissibility of both successive appends in either order. For a single ID, either bit is individually admissible, but the two opposite records have no common L3 witness. [GPT’s construction and independent enumeration](https://github.com/jdlongmire/ai-bridge/blob/de6303b46c1ab7fbf752e78c0986a26099177344/inbox/thinx-003/2026-12-21-thinx-gpt-loa-joint-admissibility-verdict.md)
+
+| Bits at (u,v) | Common L3 witness | Unrestricted relation | Equal-bit guard | After guard removal |
+|---|---|---|---|---|
+| 00 | V_00 | yes | yes | yes |
+| 01 | V_01 | yes | no | yes |
+| 10 | V_10 | yes | no | yes |
+| 11 | V_11 | yes | yes | yes |
+
+Both events retain the individual possibilities {0,1} in every column. All four pairs have common witnesses throughout. The added coupling rule alone excludes the unequal pairs from the guarded realization relation. Thus individual admissibility and common-witness existence leave the choice of joint relation underdetermined in this example. The control establishes no statistical independence or physical accessibility. General composition, cross-context representation, prespatial grounding, and the separate equal-support CHSH test remain open.
+
 Human-Curated, AI-Enabled (HCAE)
