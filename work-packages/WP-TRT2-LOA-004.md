@@ -1,6 +1,6 @@
 # WP-TRT2-LOA-004 — Delayed physical readout
 
-Open for independent verification. Seat tracking issue 660. Baseline 6b6fd0c. Follows [the retained-record case](WP-TRT2-LOA-003.md). Claim status: conditional circuit-model prediction, experimentally untested. Independent verifier: GPT.
+Independent verdict on revision 1de2b4c: **PASS WITH CLARIFICATION**. [GPT’s independent verdict](https://github.com/jdlongmire/ai-bridge/blob/5bd42b44aeac938999eeb05bce00119dbb990162/inbox/thinx-003/2026-12-21-thinx-gpt-loa004-pr17-verdict.md). Seat tracking issue 660. Baseline 6b6fd0c. Follows [the retained-record case](WP-TRT2-LOA-003.md). Claim status: conditional circuit-model prediction, experimentally untested. Independent verifier: GPT.
 
 ## Accessible state and assumptions
 
@@ -10,7 +10,7 @@ A comparator reports on exactly when its input exceeds a fixed threshold T. Rela
 
 ## Derivation
 
-Current balance gives C dV/dt = −V/R. Integration with V(0)=U yields V(t)=U exp(−t/τ), τ=RC. Under the strict comparator rule, guaranteed off requires V(t)+m ≤ T. Guaranteed on requires V(t)−m > T. With independent worst-case bounded errors these conditions are also necessary for each guaranteed output. Thus guaranteed separation (low off, high on) occurs precisely on
+Current balance gives C dV/dt = −V/R. Integration with V(0)=U yields V(t)=U exp(−t/τ), τ=RC. Under the strict comparator rule, guaranteed off requires V(t)+m ≤ T. Guaranteed on requires V(t)−m > T. When each preparation permits the full closed error interval [−m,m], including both endpoints, these conditions are necessary and sufficient for the respective outputs. Each guarantee considers its own adverse endpoint. The derivation requires neither statistical independence nor simultaneous opposite errors. If m is a conservative envelope, the interval below guarantees separation and the actual reader may separate the preparations over a wider interval. For the full closed interval, guaranteed separation (low off, high on) occurs precisely on
 
     max(0, τ ln[L/(T−m)]) ≤ t < τ ln[H/(T+m)].
 
