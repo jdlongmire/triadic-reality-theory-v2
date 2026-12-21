@@ -10,13 +10,13 @@ Do necessary ontological conditions of actualization impose independently discov
 
 | Gate | Responsible role | Evidence and exit decision |
 |---|---|---|
-| Frame and register | Research author (thinx-003 for this iteration) | Compare source §§1–7, corrective handoff and verdict. Locate versioned controlling Scientific Design method and map each stage to owner, artifact, evidence and exit criterion before claiming methodological conformance. |
+| Frame and register | Research author (thinx-003 for this iteration) | Compare source §§1–7, corrective handoff and verdict. Map the governing TRT tiers to owner, artifact, evidence and exit decision; see [the worked case](WP-TRT2-LOA-003.md). |
 | Formal and adversarial cases | Research author | Execute [iteration 1](WP-TRT2-LOA-002.md). Record both conditional successes and premise-removal failures. |
 | Physical interpretation | Formal Methods | Map finite cases into TRT-M0, label imported assumptions, distinguish model predictions from instrument evidence, specify an independently measurable failure criterion. |
 | Independent review | Different role from author, assignment pending | Reproduce evidence, review semantic match, check alternative explanations and primary sources. Return pass, narrow, or reject for each claim. |
 | Integration | Research Principal and designated reviewer | Review branch and PR. Record outstanding obligations and decisions. Claim promotion and release need separate decisions. |
 
-The journal editorial process at scientific-designism revision 0bf513c concerns submission and review. The controlling research-method edition remains unconfirmed. Until sourced, the gates above are the project execution plan. Source review must check the Longmire edition and DOI, historical attributions, and primary quantum-logic, contextuality, Bell and measurement sources before manuscript claims. Paper outline: conjecture and scope; typed semantics; model and countermodels; conditions for physical interpretation; limitations and open discriminators.
+The journal editorial process at scientific-designism revision 0bf513c concerns submission and review. JD clarified that the formal programme methodology governs the research: [Methodology — Popper, Lakatos, and the Falsifiability Ladder](https://github.com/jdlongmire/triadic-reality-theory/blob/0177dc4a0acaebfb5e3c3b4d187205c14b476c05/0-program-methods/METHODOLOGY.md). The gates above implement the project execution plan. Source review must check the Longmire edition and DOI, historical attributions, and primary quantum-logic, contextuality, Bell and measurement sources before manuscript claims. Paper outline: conjecture and scope; typed semantics; model and countermodels; conditions for physical interpretation; limitations and open discriminators.
 
 ## Research register
 
