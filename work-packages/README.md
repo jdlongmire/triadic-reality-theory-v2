@@ -7,3 +7,6 @@
 Assignments are as proposed in the stand-up work order and acknowledged in the stand-up receipt. An assignment here does not assert that another agent is running; each lead acknowledges its own package through ai-bridge.
 
 Human-Curated, AI-Enabled (HCAE)
+
+- [WP-TRT2-LOA-001](WP-TRT2-LOA-001.md) — Law of Actualization research plan and obligation register.
+- [WP-TRT2-LOA-002](WP-TRT2-LOA-002.md) — Finite realization cases, premise removal and CM-5.
