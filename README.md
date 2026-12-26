@@ -1,3 +1,5 @@
+> **Superseded 2026-12-26.** This repository is retired as a research home under ADR-TRT-CON-001 (gates G1-G5 PASS, approved by JD). The single research home for Triadic Reality Theory is [jdlongmire/triadic-reality-theory](https://github.com/jdlongmire/triadic-reality-theory), where this tree is preserved verbatim under `04-models/trt2` (manifest `90-archive/manifest.json`, source commit 6b6fd0c7) and the accepted baseline is tagged `baseline/convergence-2026-12-26`. This repository is renamed `ztype-triadic-reality-theory-v2` and made read-only; its commit and review history is preserved. See SUPERSEDED.md.
+
 # Triadic Reality Theory v2 (TRT v2)
 
 **Status: candidate canonical research repository. Not yet promoted.**
